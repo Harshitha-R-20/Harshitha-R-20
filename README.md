@@ -1,84 +1,61 @@
 <div align="center">
 
-# Hi, I'm Harshitha R 👋
+![Harshitha R — AI applications, automation and analytics](assets/profile-banner.svg)
 
-**Aspiring Data Analyst | Business Analyst | Python · SQL · Power BI**
-
-Bengaluru, India · B.E. Civil Engineering, Class of 2027
-
-I turn messy data into clear, decision-ready insights. My work brings together data cleaning, statistical analysis, SQL, machine learning and business intelligence—with an emphasis on explaining the *limitations* as clearly as the results.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshitha-r-685002276)
-[![Email](https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:harshithar2027@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20Projects-215E93?style=flat-square&logo=github&logoColor=white)](https://github.com/Harshitha-R-20?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harshitha-r-685002276)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshithar2027@gmail.com)
 
 </div>
 
----
+## About me
 
-### Featured projects
+I'm Harshitha, a final-year engineering student at DSCE, Bengaluru (2027 batch). I started with data analytics and machine learning, and now I'm exploring how LLMs and automation can solve everyday problems.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I enjoy building projects that connect AI models with real data and APIs. Currently looking for AI, ML and Data Analytics internship opportunities.
 
-#### 🏙️ [PROPERTY IQ — Bengaluru Real Estate Intelligence](https://github.com/Harshitha-R-20/property-iq-bengaluru-real-estate)
+## What I work with
 
-**Python · SQL · SQLite · Power BI · Statistics**
-
-- Analyzed **298 residential listings** across **8 Bengaluru localities**.
-- Built a comparable **251-listing** sample for rental and sale analysis.
-- Wrote **16 SQL business queries** and designed a **four-page Power BI dashboard**.
-- Compared affordability, estimated gross rental yields, historical benchmarks and metro-corridor groupings.
-
-[Explore project →](https://github.com/Harshitha-R-20/property-iq-bengaluru-real-estate)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌤️ [Bengaluru AQI — Machine Learning Analysis](https://github.com/Harshitha-R-20/bengaluru-aqi-prediction-ml)
-
-**Python · scikit-learn · XGBoost · Statistics**
-
-- Studied **1,826 daily observations** (2021–2025) from Bengaluru.
-- Compared **Linear Regression, Random Forest, XGBoost and SVR** using chronological validation.
-- XGBoost's **recorded test R²: 0.9758**, on a **same-day AQI estimation** task.
-- Documented model diagnostics, target-provenance questions and forecasting limitations.
-
-[Explore project →](https://github.com/Harshitha-R-20/bengaluru-aqi-prediction-ml)
-
-</td>
-</tr>
-</table>
-
-### Skills & tools
-
-| Area | Skills |
+| Area | Tools |
 |---|---|
-| **Data analysis** | Python, pandas, NumPy, exploratory data analysis, data cleaning, statistics |
-| **SQL & databases** | SQLite, joins, CTEs, window functions, aggregations, ranking |
-| **Business intelligence** | Power BI, Excel, KPIs, dashboard design, business storytelling |
-| **Machine learning** | scikit-learn, Random Forest, XGBoost, SVR, regression, time-aware validation |
-| **Other tools** | Google Colab, Jupyter, Matplotlib, seaborn, Figma |
+| Programming | ![Python](https://skillicons.dev/icons?i=py,js) · SQL |
+| Generative AI & automation | ![Gemini](https://img.shields.io/badge/Gemini-LLM%20integration-4285F4?logo=googlegemini) ![n8n](https://img.shields.io/badge/n8n-Workflow%20automation-EA4B71?logo=n8n) · REST APIs · Structured outputs |
+| Machine learning | scikit-learn · XGBoost · Random Forest · Regression |
+| Data analytics | Pandas · NumPy · Power BI · Excel · Plotly |
+| Development | ![Tools](https://skillicons.dev/icons?i=git,github,sqlite) · Streamlit · Jupyter |
 
-### A little about me
+## Featured projects
 
-- 🎓 Final-year **Civil Engineering** student at Dayananda Sagar College of Engineering, Bengaluru (**2027 batch**).
-- 📊 Interested in **Data Analyst, Business Analyst and BI Analyst** opportunities.
-- 🧩 I enjoy framing practical business questions, validating assumptions and communicating findings clearly.
-- 📚 Volunteer educator supporting Grade 9 students at **Yuva Bengaluru Trust**.
-- 🛠️ I also explore engineering-focused tools and UI/UX design.
+| Project | What I built |
+|---|---|
+| [ApplyIQ](https://github.com/Harshitha-R-20/applyiq-n8n-automation) | 63-node AI workflow for internship discovery, vacancy screening, tailored resumes and recruiter outreach drafts. |
+| [Ask PropertyIQ](https://github.com/Harshitha-R-20/ask-propertyiq-ai-analytics) | LLM-powered natural-language-to-SQL application for Bengaluru real estate analytics. [Live app](https://ask-propertyiq-ai.streamlit.app/) |
+| [Property IQ](https://github.com/Harshitha-R-20/property-iq-bengaluru-real-estate) | Analyzed 298 listings across 8 localities, with 16 SQL queries and a four-page Power BI dashboard. |
+| [Bengaluru AQI](https://github.com/Harshitha-R-20/bengaluru-aqi-prediction-ml) | Compared ML models on 1,826 daily observations. Recorded XGBoost test R² of 0.9758 for same-day AQI estimation, not future forecasting. |
 
-### Currently focusing on
+## Currently learning
 
-Building stronger SQL, Power BI and analytics workflows; documenting projects so someone else can understand, critique and reproduce the work where data permissions allow.
+- Generative AI, prompt engineering and LLM evaluation
+- AI agents and retrieval-augmented generation (RAG)
+- Building reliable API-driven automation
+
+## GitHub activity
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Harshitha-R-20&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitha-R-20&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+## Beyond code
+
+I volunteer as an educator for Grade 9 students at Yuva Bengaluru Trust. I enjoy learning by building and explaining what I learn.
 
 ---
 
 <div align="center">
 
-**Let's connect and talk data, analytics or interesting problems.**
-
-[LinkedIn](https://www.linkedin.com/in/harshitha-r-685002276) · [Email](mailto:harshithar2027@gmail.com) · [Repositories](https://github.com/Harshitha-R-20?tab=repositories)
+[Explore my repositories](https://github.com/Harshitha-R-20?tab=repositories) · [Let's connect](https://www.linkedin.com/in/harshitha-r-685002276)
 
 </div>
