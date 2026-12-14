@@ -38,16 +38,6 @@ I enjoy building projects that connect AI models with real data and APIs. Curren
 - AI agents and retrieval-augmented generation (RAG)
 - Building reliable API-driven automation
 
-## GitHub activity
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Harshitha-R-20&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshitha-R-20&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
 ## Beyond code
 
 I volunteer as an educator for Grade 9 students at Yuva Bengaluru Trust. I enjoy learning by building and explaining what I learn.
